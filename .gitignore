@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+scripts/node_modules/
+
+# Compiled output
+dist/
+
+# Environment — never commit secrets
+.env
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/

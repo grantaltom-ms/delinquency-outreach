@@ -1,0 +1,16 @@
+{
+  "name": "appfolio-sync",
+  "version": "1.0.0",
+  "description": "AppFolio delinquency CSV sync to Supabase for Milestone Properties",
+  "main": "appfolio_sync.js",
+  "scripts": {
+    "sync": "node appfolio_sync.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.0",
+    "csv-parse": "^5.5.6"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
